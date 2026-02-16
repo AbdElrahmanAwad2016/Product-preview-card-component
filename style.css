@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #f2ebe3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  width: 580px;
+  background-color: white;
+  height: 410px;
+  border-radius: 10px;
+  display: flex;
+  transition: 0.1s;
+}
+
+.perfume-img {
+  width: 50%;
+  background-image: url(imgs/image-product-desktop.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.perfume-info {
+  width: 50%;
+  padding: 25px;
+  color: #6c7289;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.Product {
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.brand {
+  color: #1c232b;
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.details {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: rgb(60, 128, 103);
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-family: "Fraunces", serif;
+}
+
+sup {
+  color: #6c7289;
+  text-decoration: line-through;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  background-color: #3c8067;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-weight: 700;
+  transition: 0.2s;
+}
+
+button i {
+  margin-right: 10px;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: #1b4133;
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 65%;
+    max-width: 350px;
+    height: auto;
+    flex-direction: column;
+  }
+
+  .perfume-img {
+    width: 100%;
+    height: 240px;
+    background-image: url(imgs/image-product-mobile.jpg);
+    border-radius: 10px 10px 0 0;
+  }
+
+  .perfume-info {
+    width: 100%;
+    padding: 24px;
+    gap: 16px;
+  }
+
+  .brand {
+    font-size: 28px;
+    margin-top: -20px;
+  }
+}
